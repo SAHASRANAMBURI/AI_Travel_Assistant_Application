@@ -11,14 +11,7 @@ st.set_page_config(
     page_title="Travel Chatbot",
     page_icon="🗺️"
 )
-# Header with two logos
-col1, col2, col3 = st.columns([1, 4, 1])
-
-with col1:
-    st.image("innomatics_logo.png", width=200)
-
-with col3:
-    st.image("svecw_logo.png", width=200)
+# Header with 
 
 st.title("🗺️ Travel Assistant")
 st.caption("Ask general travel-related questions")
